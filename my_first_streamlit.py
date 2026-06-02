@@ -6,7 +6,7 @@ GOOGLE_API_KEY = st.secrets["GOOGLEAPIKEY"]
 
 client = genai.Client(api_key=GOOGLE_API_KEY)
 
-st.title("Hello Streamlit!")
+st.title("Hii Streamlit!")
 
 
  
